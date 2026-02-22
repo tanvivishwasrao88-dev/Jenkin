@@ -1,0 +1,153 @@
+[200~<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>NEXUS GAMING</title>
+		<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+	      --neon-cyan: #00f5ff;
+	          --neon-pink: #ff006e;
+		      --neon-purple: #8b00ff;
+		          --dark-bg: #020008;
+			      --darker: #050012;
+			          --card-bg: rgba(0,245,255,0.04);
+				      --glow-cyan: 0 0 20px #00f5ff, 0 0 40px #00f5ff55;
+				          --glow-pink: 0 0 20px #ff006e, 0 0 40px #ff006e55;
+					    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+      body {
+	          background: var(--dark-bg);
+		      color: #e0e0e0;
+		          font-family: 'Rajdhani', sans-serif;
+			      overflow-x: hidden;
+			          cursor: none;
+				    }
+
+        /* Custom cursor */
+        .cursor {
+		    position: fixed; width: 12px; height: 12px;
+		        background: var(--neon-cyan); border-radius: 50%;
+			    pointer-events: none; z-index: 9999;
+			        transform: translate(-50%, -50%);
+				    transition: transform 0.1s, background 0.3s;
+				        box-shadow: var(--glow-cyan);
+					  }
+	  .cursor-trail {
+		      position: fixed; width: 30px; height: 30px;
+		          border: 1px solid var(--neon-cyan);
+			      border-radius: 50%; pointer-events: none; z-index: 9998;
+			          transform: translate(-50%, -50%);
+				      transition: all 0.15s ease;
+				          opacity: 0.5;
+					    }
+
+	    /* Grid background */
+	    body::before {
+		        content: '';
+			    position: fixed; inset: 0;
+			        background-image:
+					      linear-gradient(rgba(0,245,255,0.04) 1px, transparent 1px),
+				      linear-gradient(90deg, rgba(0,245,255,0.04) 1px, transparent 1px);
+				          background-size: 60px 60px;
+					      pointer-events: none; z-index: 0;
+					        }
+
+	      /* Scanline effect */
+	      body::after {
+		          content: '';
+			      position: fixed; inset: 0;
+			          background: repeating-linear-gradient(
+					        0deg, transparent, transparent 2px,
+						      rgba(0,0,0,0.15) 2px, rgba(0,0,0,0.15) 4px
+							          );
+					          pointer-events: none; z-index: 1;
+						      animation: scanlines 0.1s linear infinite;
+						        }
+
+	        @keyframes scanlines { to { background-position: 0 4px; } }
+
+		  /* NAV */
+		  nav {
+			      position: fixed; top: 0; width: 100%;
+			          display: flex; align-items: center; justify-content: space-between;
+				      padding: 1.2rem 4rem;
+				          background: rgba(2,0,8,0.9);
+					      border-bottom: 1px solid rgba(0,245,255,0.2);
+					          backdrop-filter: blur(20px);
+						      z-index: 1000;
+						        }
+
+		    .logo {
+			        font-family: 'Orbitron', monospace;
+				    font-size: 1.6rem; font-weight: 900;
+				        color: var(--neon-cyan);
+					    text-shadow: var(--glow-cyan);
+					        letter-spacing: 4px;
+						  }
+		      .logo span { color: var(--neon-pink); text-shadow: var(--glow-pink); }
+
+		        nav ul { display: flex; gap: 2.5rem; list-style: none; }
+			  nav a {
+				      font-family: 'Rajdhani', sans-serif;
+				          font-size: 0.95rem; font-weight: 600;
+					      color: #aaa; text-decoration: none;
+					          letter-spacing: 2px; text-transform: uppercase;
+						      transition: color 0.3s;
+						          position: relative;
+							    }
+			    nav a::after {
+				        content: ''; position: absolute; bottom: -4px; left: 0;
+					    width: 0; height: 1px;
+					        background: var(--neon-cyan);
+						    transition: width 0.3s;
+						      }
+			      nav a:hover { color: var(--neon-cyan); }
+			        nav a:hover::after { width: 100%; }
+
+				  .nav-cta {
+					      background: transparent;
+					          border: 1px solid var(--neon-cyan);
+						      color: var(--neon-cyan) !important;
+						          padding: 0.5rem 1.5rem;
+							      font-family: 'Orbitron', monospace;
+							          font-size: 0.75rem !important;
+								      cursor: none;
+								          transition: all 0.3s !important;
+									    }
+				    .nav-cta:hover {
+					        background: var(--neon-cyan);
+						    color: var(--dark-bg) !important;
+						        box-shadow: var(--glow-cyan);
+							  }
+				      .nav-cta::after { display: none; }
+
+				        /* HERO */
+				        .hero {
+						    position: relative; z-index: 2;
+						        min-height: 100vh;
+							    display: flex; align-items: center;
+							        padding: 8rem 4rem 4rem;
+								    overflow: hidden;
+								      }
+
+					  .hero-content { max-width: 700px; }
+
+					    .hero-tag {
+						        font-family: 'Orbitron', monospace;
+							    font-size: 0.7rem; letter-spacing: 6px;
+							        color: var(--neon-pink);
+								    text-shadow: var(--glow-pink);
+								        margin-bottom: 1.5rem;
+									    opacity: 0; animation: fadeUp 0.8s 0.2s forwards;
+									      }
+
+					      .hero h1 {
+						          font-family: 'Orbitron', monospacace;font-size:0.85rem;">${p.prize}</td>
+							      </tr>`;
+					      });
+
+				      // ─
